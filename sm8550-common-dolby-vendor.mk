@@ -48,6 +48,7 @@ PRODUCT_PACKAGES += \
     libswspatializer_ext \
     libdlbvol \
     libhwdap \
+    libmisoundfx \
     libspatializer \
     libswspatializer \
     libdlbdsservice \
