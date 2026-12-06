@@ -1,7 +1,6 @@
 #
 #
 # Automatically generated file. DO NOT MODIFY
-# Adapted by lofx-lee for Xiaomi 13 Pro (Nuwa)
 #
 #
 
@@ -22,7 +21,15 @@ PRODUCT_COPY_FILES += \
 
 # Dolby Properties
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.vendor.dolby.dax.version=DAX3_3.6.0.12_r1 \
+    ro.vendor.dolby.dax.version=DAX3_3.8.5.20_r1 \
+    ro.vendor.audio.dolby.dax.support=true \
+    ro.vendor.audio.dolby.dax.version=DAX3_3.8.5.20_r1 \
+    ro.vendor.audio.dolby.eq.half=true \
+    ro.vendor.audio.dolby.surround.enable=false \
+    ro.vendor.audio.dolby.vision.support=true \
+    ro.vendor.audio.feature.spatial=7 \
+    ro.audio.spatializer_enabled=true \
+    ro.audio.stereo_spatialization_enabled=true \
     vendor.audio.dolby.ds2.enabled=false \
     vendor.audio.dolby.ds2.hardbypass=false
 
